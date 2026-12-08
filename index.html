@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gecreativ Pricing Guide</title>
+<meta name="claude:search" content="Halaman daftar harga (pricing guide) Gecreativ untuk layanan desain seperti logo & brand identity, pitch deck, dan Meta Ads. Pengunjung memilih kategori dan paket, melihat promo diskon 50% dengan hitung mundur slot harian, lalu memesan lewat WhatsApp. Tampilan bersih bernuansa biru dan kuning, tersedia dalam bahasa Indonesia dan Inggris.">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f7f8fe;--s:#fff;--ink:#0f1330;--mut:#565b7c;--line:#e4e7f6;--br:#3b4bd8;--brd:#2c39b0;--ac:#f5cd00;--e:cubic-bezier(.2,.8,.2,1);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -145,6 +146,10 @@ h1 em{font-style:normal;background:linear-gradient(100deg,var(--br),#7b5cf0);-we
 .bd1{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px rgba(15,19,48,.08);border-radius:999px;padding:7px 16px;font-size:.82rem;font-weight:600}
 .bd1 i{width:8px;height:8px;border-radius:50%;background:var(--br)}
 .hx h1{font-size:clamp(2.3rem,7.4vw,5.4rem);line-height:1.02;letter-spacing:-.03em;font-weight:800;text-transform:uppercase;color:#0d1b4c;margin:22px 0 16px}
+.hx{container-type:inline-size}
+.hx h1{font-size:min(5.4rem,7.2cqw);max-width:none}
+.hx h1 span{display:block;white-space:nowrap}
+.hx h1 br{display:none}
 .lead2{color:var(--mut);max-width:30em;margin:0 auto 26px}
 .cta2{display:inline-flex;align-items:center;gap:14px;min-height:54px;padding:6px 28px 6px 6px;border-radius:999px;background:linear-gradient(180deg,#5b7bff,#2f43d1);color:#fff;font-weight:700;text-decoration:none;box-shadow:0 12px 28px rgba(47,67,209,.4),inset 0 1px 0 rgba(255,255,255,.4);transition:transform .25s var(--e)}
 .cta2:hover{transform:translateY(-2px)}.cta2:active{transform:scale(.97)}
@@ -321,6 +326,71 @@ transform:translateY(16px) scale(.96);transition:transform .45s var(--e)}
 .modal .lk{color:rgba(255,255,255,.7);margin-top:6px}
 .modal small{color:rgba(255,255,255,.5)}
 @media(max-width:380px){.modal{padding:20px 18px 16px}.mn{font-size:.92rem}}
+.modal.two .slide{position:relative;display:block;margin-top:20px;height:62px;border-radius:999px;overflow:hidden;text-decoration:none;user-select:none;-webkit-user-select:none;background:linear-gradient(100deg,#2c39b0,#3b4bd8 60%,#4c5cf2);box-shadow:0 10px 24px rgba(59,75,216,.32),inset 0 0 0 1px rgba(255,255,255,.12)}
+.modal.two .slide::before{content:"";position:absolute;left:0;top:0;bottom:0;width:calc(var(--x,0px) + 56px);border-radius:999px;background:rgba(245,205,0,.28);pointer-events:none}
+.modal.two .knob{position:absolute;left:5px;top:5px;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--br);box-shadow:0 4px 12px rgba(15,19,48,.3);transform:translateX(var(--x,0px));transition:transform .45s cubic-bezier(.34,1.56,.64,1);cursor:grab;touch-action:none;z-index:2}
+.modal.two .slide.drag .knob{transition:none;cursor:grabbing}
+.modal.two .knob svg{animation:nudge 1.6s ease-in-out infinite}
+.modal.two .slide.drag .knob svg{animation:none}
+@keyframes nudge{0%,100%{transform:translateX(-2px)}50%{transform:translateX(3px)}}
+.modal.two .stxt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding-left:56px;font:600 1rem "DM Sans",sans-serif;letter-spacing:.01em;white-space:nowrap;opacity:calc(1 - var(--t,0)*1.5);background:linear-gradient(100deg,rgba(255,255,255,.55) 35%,#fff 50%,rgba(255,255,255,.55) 65%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:shim 2.4s linear infinite;pointer-events:none}
+@keyframes shim{from{background-position:150% 0}to{background-position:-50% 0}}
+@media(max-width:380px){.modal.two .stxt{font-size:.92rem}}
+/* bar promo emas (pengganti pill) */
+.pill.gold{left:16px;right:16px;margin:0 auto;max-width:560px;height:68px;min-height:68px;padding:0 14px 0 14px;gap:12px;border-radius:20px;text-align:left;color:#1a1405;overflow:hidden;background:linear-gradient(100deg,#b88400 0%,#e9a800 26%,#ffc800 52%,#f5cd00 74%,#e2a000 100%);box-shadow:0 14px 34px rgba(150,100,0,.38),inset 0 1px 0 rgba(255,255,255,.55)}
+.pill.gold::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:.45;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.pill.gold>*{position:relative;z-index:1}
+.pill.gold .pic{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#b07a00;box-shadow:0 4px 12px rgba(120,80,0,.25)}
+.pill.gold .ptx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.pill.gold .ptx b{font:700 .95rem "DM Sans",sans-serif;color:#1a1405;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill.gold #pillt{font:500 .78rem "DM Sans",sans-serif;color:rgba(26,20,5,.78);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill.gold .pbtn{flex:none;display:inline-flex;align-items:center;height:38px;padding:0 18px;border-radius:999px;font:700 .85rem "DM Sans",sans-serif;color:#fff;background:linear-gradient(180deg,#4c5cf2,#3b4bd8);border:1px solid rgba(255,255,255,.7);box-shadow:0 6px 16px rgba(44,57,176,.4)}
+@media(max-width:380px){.pill.gold{height:64px;min-height:64px;padding:0 10px;gap:10px}.pill.gold .pic{width:36px;height:36px}.pill.gold .ptx b{font-size:.88rem}.pill.gold #pillt{font-size:.72rem}.pill.gold .pbtn{padding:0 14px;height:36px}}
+/* animasi bar emas */
+.pill.gold::after{content:"";position:absolute;top:0;bottom:0;left:0;width:45%;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);transform:translateX(-120%) skewX(-18deg);animation:gshine 3.6s ease-in-out 1s infinite}
+@keyframes gshine{0%{transform:translateX(-120%) skewX(-18deg)}45%,100%{transform:translateX(320%) skewX(-18deg)}}
+.pill.gold .hand{transform-box:view-box;transform-origin:12px 12px;animation:ctick 6s linear infinite}
+@keyframes ctick{to{transform:rotate(360deg)}}
+.pill.gold .pic{animation:gring 2.2s ease-out infinite}
+@keyframes gring{0%{box-shadow:0 4px 12px rgba(120,80,0,.25),0 0 0 0 rgba(255,255,255,.75)}70%,100%{box-shadow:0 4px 12px rgba(120,80,0,.25),0 0 0 12px rgba(255,255,255,0)}}
+.pill.gold .pbtn{animation:gpulse 2s ease-in-out infinite}
+@keyframes gpulse{0%,100%{transform:scale(1);box-shadow:0 6px 16px rgba(44,57,176,.4)}50%{transform:scale(1.06);box-shadow:0 8px 22px rgba(44,57,176,.6)}}
+.pill.gold:hover .pbtn{animation-play-state:paused;transform:scale(1.08)}
+.pill.gold:active{transform:scale(.98)}
+@media(prefers-reduced-motion:reduce){.pill.gold *,.pill.gold::after{animation:none!important}}
+/* judul popup 1 baris, ukuran menyesuaikan lebar popup */
+.modal.two{container-type:inline-size}
+.modal.two .mh{flex-wrap:nowrap;gap:8px;padding:0;min-width:0}
+.modal.two .mn{white-space:nowrap;font-size:min(1rem,4.4cqw);min-width:0}
+.modal.two .mh .eyebrow{flex:none;font-size:min(.78rem,3.4cqw);padding:6px min(13px,3cqw)}
+/* slider: kuning efek glass */
+.modal.two>.mbot{background:radial-gradient(55% 45% at 85% 78%,rgba(59,75,216,.2),transparent 70%),radial-gradient(45% 40% at 10% 70%,rgba(245,205,0,.22),transparent 70%),#f7f8fe}
+.modal.two .slide{background:linear-gradient(135deg,rgba(255,232,110,.8),rgba(245,205,0,.5));-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6);border:1px solid rgba(255,255,255,.75);box-shadow:0 12px 30px rgba(245,205,0,.4),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -10px 18px rgba(240,160,0,.18)}
+.modal.two .slide::before{background:rgba(255,255,255,.5)}
+.modal.two .knob{background:linear-gradient(180deg,#4c5cf2,#3b4bd8);color:#fff;box-shadow:0 6px 16px rgba(44,57,176,.45),inset 0 1px 0 rgba(255,255,255,.35)}
+.modal.two .stxt{background:linear-gradient(100deg,rgba(15,19,48,.5) 35%,#0f1330 50%,rgba(15,19,48,.5) 65%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text}
+/* popup 2 warna: atas biru brand + glow kuning, bawah putih kebiruan */
+.modal.two{padding:0;gap:0;justify-content:flex-start;align-items:stretch;color:var(--ink);background:#f7f8fe;border-radius:32px;overflow:hidden auto;box-shadow:0 30px 70px rgba(15,19,48,.35)}
+.modal.two::before,.modal.two::after{display:none}
+.modal.two .mtop{padding:20px 24px 60px;color:#fff;text-align:center;background:radial-gradient(70% 90% at 88% 0,rgba(245,205,0,.8),transparent 62%),radial-gradient(55% 70% at 0 100%,rgba(245,205,0,.3),transparent 65%),linear-gradient(160deg,#4c5cf2,#3b4bd8 45%,#2c39b0)}
+.modal.two .mbot{position:relative;z-index:2;margin-top:-36px;padding:24px 24px 18px;background:#f7f8fe;border-radius:30px 30px 0 0;text-align:center}
+.modal.two .mn{color:#fff}
+.modal.two .eyebrow{background:rgba(255,255,255,.22);box-shadow:none;color:#fff}
+.modal.two .x{background:rgba(255,255,255,.2);color:#fff;z-index:4}
+.modal.two .x:hover{background:rgba(255,255,255,.32)}
+.modal.two h2.big{margin:20px 0 0;font-size:clamp(4.6rem,22vw,5.8rem)}
+.modal.two h2.big span{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#fff;filter:drop-shadow(0 6px 18px rgba(15,19,48,.25))}
+.modal.two h2.big sup{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--ac)}
+.modal.two .per{color:rgba(255,255,255,.92);margin:6px 0 0}
+.modal.two .sl{color:var(--brd)}
+.modal.two .sl b{color:var(--ink)}
+.modal.two .cdbox{color:var(--mut);margin-top:12px}
+.modal.two .cd{color:var(--ink);text-shadow:none}
+.modal.two .btn.pri{background:var(--br);color:#fff;border:0;box-shadow:0 10px 24px rgba(59,75,216,.32)}
+.modal.two .btn.pri:hover{background:var(--brd)}
+.modal.two .lk{color:var(--mut)}
+.modal.two small{color:#8a8fae}
+@media(max-width:380px){.modal.two .mtop{padding:18px 18px 56px}.modal.two .mbot{padding:22px 18px 16px}}
 @media(prefers-reduced-motion:reduce){.modal,.ov{transition:none}}
 </style>
 </head>
@@ -376,27 +446,27 @@ transform:translateY(16px) scale(.96);transition:transform .45s var(--e)}
 <div class="c3a"><a class="btn c3btn" data-wa="promo" target="_blank" rel="noopener"><svg class="ic"><use href="#wa"/></svg><span id="c3bt" data-i="Chat &amp; klaim promo|Chat &amp; claim promo"></span></a></div>
 <div class="c3k"><span class="sl"></span></div>
 </div></div>
-<p class="cap"><b data-i="Konsultasi langsung|Talk to us directly"></b> <span>WhatsApp 0895-1891-0449</span></p>
 </div>
 </section>
 </main>
 <footer>© 2026 Gecreativcom | Advertising &amp; Creative Agency</footer>
 
 <div class="ov" id="ov" hidden>
-<div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
-<button class="x" id="mx" aria-label="Tutup">×</button>
+<div class="modal two" role="dialog" aria-modal="true" aria-labelledby="mt">
+<div class="mtop">
 <div class="mh"><span class="mn">Logo &amp; Brand Identity</span><span class="eyebrow" data-i="Hemat 50%|Save 50%"></span></div>
 <h2 class="big" id="mt"><span>50</span><sup>%</sup></h2>
 <p class="per" data-i="Diskon hari ini|Off today"></p>
-<p class="s" data-i="Kuota 5 client per hari. Berlaku untuk semua paket Brand Identity.|Limited to 5 clients per day. Valid for all Brand Identity plans."></p>
-<div class="dots slotdots"></div>
+</div>
+<div class="mbot">
 <p class="sl"></p>
 <p class="cdbox"><span data-i="Promo berakhir dalam|Promo ends in"></span> <span class="cd"></span></p>
-<a class="btn pri full" id="mwa" data-wa="promo" target="_blank" rel="noopener"><span id="mwat"></span><svg class="ar2" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-4.5-4.5L16 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="slide" id="mwa" data-wa="promo" target="_blank" rel="noopener"><span class="knob" id="knob"><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-4.5-4.5L16 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="stxt" id="mwat"></span></a>
 <button class="lk" id="mlater" data-i="Nanti saja|Maybe later"></button>
 <small data-i="S&amp;K berlaku.|Terms apply."></small>
+</div>
 </div></div>
-<button class="pill" id="pill" hidden><i></i><span id="pillt"></span></button>
+<button class="pill gold" id="pill" hidden><span class="pic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="hand" d="M12 12V7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="ptx"><b data-i="Promo 50% hari ini|50% off today"></b><span id="pillt"></span></span><span class="pbtn" data-i="Klaim|Claim"></span></button>
 
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -439,7 +509,7 @@ $$('.cd').forEach(e=>e.textContent=cdTxt);$$('.sn').forEach(e=>e.textContent=slo
 $$('.slotdots').forEach(e=>e.innerHTML=Array.from({length:QUOTA},(_,i)=>`<span class="${i<slots?'on':'off'}"></span>`).join(''));
 const sl=slots?(lang==='id'?`Sisa <b>${slots}</b> dari ${QUOTA} slot hari ini`:`<b>${slots}</b> of ${QUOTA} slots left today`):T('Slot hari ini penuh. Antre untuk besok.|Today’s slots are full. Join tomorrow’s waitlist.');
 $$('.sl').forEach(e=>e.innerHTML=sl);
-$('#mwat').textContent=slots?T('Klaim promo via WhatsApp|Claim promo on WhatsApp'):T('Antre promo besok via WhatsApp|Join tomorrow’s waitlist on WhatsApp');
+$('#mwat').textContent=slots?T('Geser untuk klaim promo|Slide to claim promo'):T('Geser untuk antre besok|Slide to join tomorrow’s waitlist');
 $('#pillt').textContent=slots?(lang==='id'?`Sisa ${slots} slot · ${cdTxt}`:`${slots} slots left · ${cdTxt}`):T('Slot penuh · antre besok|Slots full · join waitlist');
 $$('[data-wa=promo]').forEach(a=>a.href=wa(promoMsg()));
 const pc=slots?Math.max(50,Math.round(slots/QUOTA*100)):0;$('#c3bar').style.setProperty('--p',pc+'%');$('#c3bar').firstElementChild.style.minWidth=slots?'58px':'0';$('#c3bar').setAttribute('aria-label',sl.replace(/<[^>]+>/g,''));
@@ -483,13 +553,23 @@ window.open(wa(m),'_blank','noopener')}
 else if(b.dataset.meta!==undefined){const m=META[+b.dataset.meta];
 window.open(wa(lang==='id'?`Halo Gecreativ, saya tertarik dengan Meta Ads paket ${T(m.n)} (${fmt(m.p)}). Boleh minta info lebih lanjut?`:`Hello Gecreativ, I’m interested in the Meta Ads ${T(m.n)} plan (${fmt(m.p)}). Could you share more details?`),'_blank','noopener')}
 });
-function setLang(){cur=lang==='id'?'IDR':'USD';document.documentElement.lang=lang;$$('#langSeg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.l===lang));$$('[data-i]').forEach(e=>e.textContent=T(e.dataset.i));$('#mx').setAttribute('aria-label',T('Tutup|Close'));render();tick()}
+function setLang(){cur=lang==='id'?'IDR':'USD';document.documentElement.lang=lang;$$('#langSeg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.l===lang));$$('[data-i]').forEach(e=>e.textContent=T(e.dataset.i));render();tick()}
+
+/* ---- slide to claim (seperti "slide to answer" iPhone) ---- */
+(function(){const a=$('#mwa'),k=$('#knob');let sx=0,max=0,x=0,drag=false;
+function set(v){x=Math.max(0,Math.min(max,v));a.style.setProperty('--x',x+'px');a.style.setProperty('--t',max?(x/max).toFixed(3):0)}
+k.addEventListener('pointerdown',e=>{drag=true;max=a.clientWidth-k.offsetWidth-10;sx=e.clientX-x;a.classList.add('drag');try{k.setPointerCapture(e.pointerId)}catch(_){}e.preventDefault()});
+k.addEventListener('pointermove',e=>{if(drag)set(e.clientX-sx)});
+const end=()=>{if(!drag)return;drag=false;a.classList.remove('drag');if(max&&x/max>.85){set(max);a.click();setTimeout(()=>set(0),800)}else set(0)};
+k.addEventListener('pointerup',end);k.addEventListener('pointercancel',end);
+a.addEventListener('click',e=>{if(e.detail!==0)e.preventDefault()}); /* mouse/touch hanya lewat geser; Enter/Space keyboard tetap membuka link */
+})();
 
 /* ---- popup promo ---- */
 let last=null;
 function openP(){const o=$('#ov');last=document.activeElement;o.hidden=false;$('#pill').hidden=true;requestAnimationFrame(()=>o.classList.add('show'));setTimeout(()=>$('#mwa').focus(),50)}
 function closeP(){const o=$('#ov');o.classList.remove('show');setTimeout(()=>{o.hidden=true;$('#pill').hidden=false;if(last&&last.focus)last.focus()},220)}
-$('#pill').onclick=openP;$('#mx').onclick=closeP;$('#mlater').onclick=closeP;
+$('#pill').onclick=openP;$('#mlater').onclick=closeP;
 $('#ov').addEventListener('click',e=>{if(e.target.id==='ov')closeP()});
 document.addEventListener('keydown',e=>{if($('#ov').hidden)return;if(e.key==='Escape')closeP();
 if(e.key==='Tab'){const f=$$('#ov button,#ov a').filter(x=>x.offsetParent),a=f[0],z=f[f.length-1];
