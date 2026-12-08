@@ -556,13 +556,13 @@ window.open(wa(lang==='id'?`Halo Gecreativ, saya tertarik dengan Meta Ads paket 
 function setLang(){cur=lang==='id'?'IDR':'USD';document.documentElement.lang=lang;$$('#langSeg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.l===lang));$$('[data-i]').forEach(e=>e.textContent=T(e.dataset.i));render();tick()}
 
 /* ---- slide to claim (seperti "slide to answer" iPhone) ---- */
-(function(){const a=$('#mwa'),k=$('#knob');let sx=0,max=0,x=0,drag=false;
+(function(){const a=$('#mwa'),k=$('#knob');let sx=0,max=0,x=0,drag=false,moved=false,sx0=0,go=false;
 function set(v){x=Math.max(0,Math.min(max,v));a.style.setProperty('--x',x+'px');a.style.setProperty('--t',max?(x/max).toFixed(3):0)}
-k.addEventListener('pointerdown',e=>{drag=true;max=a.clientWidth-k.offsetWidth-10;sx=e.clientX-x;a.classList.add('drag');try{k.setPointerCapture(e.pointerId)}catch(_){}e.preventDefault()});
-k.addEventListener('pointermove',e=>{if(drag)set(e.clientX-sx)});
-const end=()=>{if(!drag)return;drag=false;a.classList.remove('drag');if(max&&x/max>.85){set(max);a.click();setTimeout(()=>set(0),800)}else set(0)};
+k.addEventListener('pointerdown',e=>{drag=true;max=a.clientWidth-k.offsetWidth-10;sx=e.clientX-x;a.classList.add('drag');try{k.setPointerCapture(e.pointerId)}catch(_){}moved=false;sx0=e.clientX;if(e.pointerType==='mouse')e.preventDefault()});
+k.addEventListener('pointermove',e=>{if(drag){if(Math.abs(e.clientX-sx0)>6)moved=true;set(e.clientX-sx)}});
+const end=()=>{if(!drag)return;drag=false;a.classList.remove('drag');if(max&&x/max>.85){set(max);go=true;a.click();go=false;setTimeout(()=>set(0),800)}else set(0)};
 k.addEventListener('pointerup',end);k.addEventListener('pointercancel',end);
-a.addEventListener('click',e=>{if(e.detail!==0)e.preventDefault()}); /* mouse/touch hanya lewat geser; Enter/Space keyboard tetap membuka link */
+a.addEventListener('click',e=>{if(!go&&moved)e.preventDefault();moved=false}); /* tap langsung buka WA; geser tidak tuntas tidak membuka */
 })();
 
 /* ---- popup promo ---- */
